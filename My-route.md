@@ -22,5 +22,12 @@
 - app.js:行為層，承接原本頁面互動 JS（進度條、reveal、Mermaid lightbox、roadmap 互動等）。<br>
 3. 微調佈局
 
+## 0329<br>
+1. main作為主線，創建分支m_b_layout及test，前者測試layout更改，後者測試上線前最終版<br>
+2. Github Action雙軌（預覽 + 正式）設定:<br>
+a. build 會在分支上成功執行，deploy 在分支上會被跳過(預覽)<br>
+b. deploy 只在 push 到 main 時執行(正式)<br>
+
+
 
 
