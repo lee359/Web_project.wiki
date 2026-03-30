@@ -25,8 +25,8 @@
 ## 0329<br>
 1. main作為主線，創建分支m_b_layout及test，前者測試layout更改，後者測試上線前最終版<br>
 2. Github Action雙軌（預覽 + 正式）設定:<br>
-a. build 會在分支上成功執行，deploy 在分支上會被跳過(預覽)<br>
-b. deploy 只在 push 到 main 時執行(正式)<br>
+- 預覽:執行pull request，測試版會部署到Netlify，並產生預覽URL檢查效果<br>
+- 正式: 預覽確認沒問題後，push 到 main ，正式部屬到github page<br>
 
 
 
